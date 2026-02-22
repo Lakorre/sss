@@ -1,4 +1,4 @@
-local dui = MachoCreateDui(URL_TO_INDEX)
+local dui = MachoCreateDui("http://143.14.44.52/BuLLeT-Dui/index.html")
 MachoShowDui(dui)
 
 Citizen.CreateThread(function()
